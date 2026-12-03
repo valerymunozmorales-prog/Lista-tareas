@@ -81,7 +81,7 @@ lista.addEventListener("click", function (evento) {
     li.remove();
   }
 
-  actualizarProgreso();
+e
 });
 
 actualizarProgreso();
